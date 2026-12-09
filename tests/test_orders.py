@@ -1,5 +1,6 @@
 import pytest
-from app.orders import order_total, parse_orders
+
+from app.orders import parse_orders, order_total
 
 SAMPLE = ["1,pen,10,1.50", "2,book,2,12.00"]
 
@@ -21,3 +22,6 @@ def test_order_total():
 def test_bad_line_raises():
     with pytest.raises(ValueError):
         parse_orders(["not,enough"])
+
+
+# small note
